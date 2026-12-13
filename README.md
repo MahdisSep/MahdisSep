@@ -3,7 +3,7 @@
 
 ## 👩‍💻 About Me
 
-I’m **Mahdis Sepahvand**. My passion lies at the intersection of **computer vision, deep learning, medical imaging**, and **generative & diffusion models**. I also explore **multimodal models** and **data science** applications.  
+I’m **Mahdis Sepahvand**. My passion lies at the intersection of **computer vision, deep learning, medical imaging**, and **generative & diffusion models**. I also explore **multimodal models** and **Trustworthy AI** applications.  
 
 ## 📫 Let’s collaborate  
 If you’re interested in imaging-AI, generative modelling, or multimodal systems – drop me a message!  
